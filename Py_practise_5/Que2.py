@@ -1,0 +1,11 @@
+numbers = [5, 2, 9, 1, 7]
+print(numbers)
+numbers.sort()
+print(numbers)  
+numbers.append(10)
+numbers.remove(2)
+print(numbers)  
+list_items = input("Enter the items of the list separated by commas: ").split(" , ")
+print(list_items)
+list_items.insert(1, "David")
+print(list_items)
